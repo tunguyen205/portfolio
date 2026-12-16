@@ -109,7 +109,6 @@ window.SITE = {
     // Corporate film
     { title: "Scholarship Film (EN)", client: "Sacombank", category: "corporate", url: D("1UkNPDZAvOI43gIkUzLy7VIz3igNCkbyj") },
     { title: "10 Year Journey", client: "IAA", category: "corporate", url: D("19tPHWZurI2xg4ptpnSAklA8TMQdgaQJj") },
-    { title: "Explainer", client: "AXI", category: "corporate", url: D("1UC3G4sUvbGlWnK4jdNYhHOYfDBpHB7l0") },
 
     // Podcast
     { title: "Dock & Talk #6: Leadership with Compassion", client: "Campus Saigon", category: "podcast", url: D("12Dvi9EBuRkfjSBK-N0cQieIe5A_Izmck") },
@@ -118,6 +117,7 @@ window.SITE = {
 
     // Talking head
     { title: "KB01", client: "YN & Associates", category: "talking", url: D("1UBRfXYU38lnVquHW1Tn4akEHz4p-9y-U") },
+    { title: "Explainer", client: "AXI", category: "talking", url: D("1UC3G4sUvbGlWnK4jdNYhHOYfDBpHB7l0") },
     { title: "Why I Recommend Blogging to Every Law Firm", client: "YouTube creator (US)", category: "talking", url: D("1jSkkXGOgsX21_ux1RYSJoIigGnY-7Gng") },
     { title: "Why Every Business Owner Needs to Think Like an SEO Strategist", client: "YouTube creator (US)", category: "talking", url: D("1a5iwFlPgpVu5MnBA9pZxDLTumPFKVsdd") },
     { title: "The Ultimate Guide to Apple Notes", client: "YouTube creator (US)", category: "talking", url: D("1XjasqKElaVeLW5AF8RqRTj2-OR0J67Ea") },
@@ -129,7 +129,7 @@ window.SITE = {
     { title: "Interventional Glaucoma", client: "Glaukos · Dr. Jasper Wong", category: "interview", url: D("1vVATTmzx26T7G492sPPuhipONq2IZKLy") },
 
     // Event highlight + Social media shorts
-    { title: "Event Highlight", client: "YN & Associates", category: "reels", vertical: true, url: D("1VNJoDj98DxCAz-io6_bqQOvyKnukU35O") },
+    { title: "Social Video", client: "YN & Associates", category: "reels", vertical: true, url: D("1VNJoDj98DxCAz-io6_bqQOvyKnukU35O") },
     { title: "KOL Interview Sizzle Reel", client: "AOC Da Nang", category: "social", url: D("1f8zByNLBNlciN6htXHlpubx6dujLxl8v") },
     { title: "Social Media Short #1", client: "AOC Da Nang", category: "social", url: D("1TAjoHxRAU7sGUDMNSIuZorlHIPI_3Ae3") },
     { title: "Social Media Short #2", client: "AOC Da Nang", category: "social", url: D("1U5UPvOQxdyKeYTlfB3afqVpuV2eA2KQ0") },
