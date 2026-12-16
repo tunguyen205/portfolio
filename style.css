@@ -4,8 +4,8 @@
   --line: #26262a;
   --text: #f1efe9;
   --muted: #8d8b86;
-  --accent: #3d6bff;        /* deep blue */
-  --accent-deep: #1f3fbf;
+  --accent: #1d3fd1;        /* deep blue */
+  --accent-deep: #0c2290;
   --silver: linear-gradient(100deg, #8f9298 0%, #f4f5f7 38%, #a9acb2 62%, #e6e7ea 100%);
   --display: "Anton", "Impact", sans-serif;
   --body: "Be Vietnam Pro", system-ui, sans-serif;
@@ -63,7 +63,7 @@ img { display: block; max-width: 100%; }
   overflow: hidden;
 }
 .hero-bg { position: absolute; inset: 0; z-index: -1;
-  background: radial-gradient(60% 50% at 75% 30%, rgba(46,84,230,.22), transparent 70%), var(--bg); }
+  background: radial-gradient(60% 50% at 75% 30%, rgba(18,45,190,.30), transparent 70%), var(--bg); }
 .hero-bg .bar { position: absolute; left: 0; right: 0; height: 9vh; background: #000; }
 .hero-bg .bar:first-child { top: 0; }
 .hero-bg .bar:last-child { bottom: 0; }
@@ -176,7 +176,7 @@ img { display: block; max-width: 100%; }
 /* contact */
 .contact-lead { color: var(--muted); font-size: 18px; max-width: 520px; }
 .contact-email { display: inline-block; margin-top: 24px; font-family: var(--display); text-transform: none; letter-spacing: .01em; font-size: clamp(28px, 6vw, 96px); line-height: 1.05; word-break: break-all; transition: color .2s; }
-.contact-email:hover { color: #7d9bff; }
+.contact-email:hover { color: #4f6fe8; }
 .socials { display: flex; flex-wrap: wrap; gap: 12px 28px; list-style: none; margin-top: 40px; }
 .socials a { font-size: 16px; border-bottom: 1px solid var(--line); padding-bottom: 2px; transition: border-color .2s, color .2s; }
 .socials a:hover { color: var(--accent); border-color: var(--accent); }

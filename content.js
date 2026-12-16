@@ -16,7 +16,7 @@ const D = (id) => `https://drive.google.com/file/d/${id}/view`;
 window.SITE = {
   name: "Tú Nguyễn",
   role: { en: "Freelance Video Editor", vi: "Freelance Video Editor" },
-  location: { en: "Saigon, Vietnam", vi: "Sài Gòn, Việt Nam" },
+  location: { en: "Vietnam", vi: "Việt Nam" },
 
   // Big title on the first screen (two lines, the second is orange)
   headline: {
