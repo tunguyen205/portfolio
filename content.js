@@ -74,7 +74,29 @@ window.SITE = {
     }
   ],
 
-  clients: ["Sacombank", "Vietbank", "JLL", "Glaukos", "Campus Saigon", "Axi", "YN & Associates", "AOC Da Nang"],
+  // Work experience (newest first). No dates on purpose; add "period" text if you want them.
+  experience: [
+    {
+      when: { en: "Now", vi: "Hiện tại" },
+      role: { en: "Freelance Video Editor", vi: "Freelance Video Editor" },
+      place: { en: "Remote", vi: "Làm việc từ xa" },
+      text: {
+        en: "Editing for Playstack LLC, Media MICE and other clients in Vietnam, Australia and the US.",
+        vi: "Dựng phim cho Playstack LLC, Media MICE và các khách hàng khác ở Việt Nam, Úc và Mỹ."
+      }
+    },
+    {
+      when: { en: "Before", vi: "Trước đó" },
+      role: { en: "Senior Video Editor, G92 Media", vi: "Senior Video Editor, G92 Media" },
+      place: { en: "Saigon, Vietnam", vi: "Sài Gòn, Việt Nam" },
+      text: {
+        en: "Edited videos for major companies and organizations, including Sacombank, Vietbank, Kühne Logistics University (Germany) and JLL.",
+        vi: "Dựng video cho các doanh nghiệp và tổ chức lớn như Sacombank, Vietbank, Đại học Kühne Logistics (Đức) và JLL."
+      }
+    }
+  ],
+
+  clients: ["Sacombank", "Vietbank", "JLL", "KLU", "Playstack", "Media MICE", "Glaukos", "Axi", "YN & Associates", "AOC Da Nang"],
 
   services: [
     {
@@ -151,8 +173,7 @@ window.SITE = {
     email: "ngthithanhtu205@gmail.com",
     phone: "+84 346 511 614",
     links: [
-      { label: "LinkedIn", url: "" },
-      { label: "Portfolio (Google Drive)", url: "https://drive.google.com/drive/folders/1N8b4_6WHNxGlrk2WrpGmyIfGpxMn2gzs" }
+      { label: "LinkedIn", url: "" }
     ]
   }
 };

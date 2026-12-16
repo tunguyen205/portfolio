@@ -9,7 +9,7 @@
       "hero.l1": "Cut on", "hero.l2": "the beat.",
       "hero.reel": "Play showreel", "hero.work": "See the work", "hero.pdf": "Portfolio PDF ↗",
       "work.title": "Selected work",
-      "about.title": "About", "about.clients": "Worked with", "process.title": "How I work",
+      "about.title": "About", "about.clients": "Worked with", "about.experience": "Experience", "process.title": "How I work",
       "services.title": "What I edit", "services.tools": "Tools",
       "contact.title": "Let's work",
       "contact.lead": "I'm taking on remote and international projects. Tell me what you're working on.",
@@ -22,7 +22,7 @@
       "hero.l1": "Cắt đúng", "hero.l2": "từng beat.",
       "hero.reel": "Xem showreel", "hero.work": "Xem dự án", "hero.pdf": "Portfolio PDF ↗",
       "work.title": "Dự án tiêu biểu",
-      "about.title": "Giới thiệu", "about.clients": "Đã làm cho", "process.title": "Cách mình làm",
+      "about.title": "Giới thiệu", "about.clients": "Đã làm cho", "about.experience": "Kinh nghiệm", "process.title": "Cách mình làm",
       "services.title": "Mình làm gì", "services.tools": "Công cụ",
       "contact.title": "Hợp tác",
       "contact.lead": "Mình đang nhận dự án làm từ xa và dự án quốc tế. Kể mình nghe bạn đang làm gì nhé.",
@@ -82,6 +82,9 @@
     $("#h1b").textContent = hl[1];
     const pdf = $("#pdfBtn");
     if (S.portfolioPdf) { pdf.href = S.portfolioPdf; pdf.hidden = false; } else pdf.hidden = true;
+    $("#experience").innerHTML = (S.experience || [])
+      .map((x) => `<li class="job"><span class="when">${esc(t(x.when))}</span><div><h3>${esc(t(x.role))}</h3><span class="place">${esc(t(x.place))}</span><p>${esc(t(x.text))}</p></div></li>`)
+      .join("");
     $("#clients").innerHTML = (S.clients || []).map((c) => `<li>${esc(c)}</li>`).join("");
     $("#processList").innerHTML = (S.process || [])
       .map((s2, i) => `<li class="step"><span class="idx">${String(i + 1).padStart(2, "0")}</span><h3>${esc(t(s2.title))}</h3><p>${esc(t(s2.text))}</p></li>`)
@@ -245,6 +248,6 @@
   })(start);
 
   $("#year").textContent = new Date().getFullYear();
-  $$(".section-head, .about-body, .clients, .process, .services, .tools, .contact-lead, .contact-email, .socials").forEach((el) => el.classList.add("reveal"));
+  $$(".section-head, .about-body, .experience, .clients, .process, .services, .tools, .contact-lead, .contact-email, .socials").forEach((el) => el.classList.add("reveal"));
   renderStatic();
 })();
