@@ -25,9 +25,11 @@ window.SITE = {
   },
 
   tagline: {
-    en: "Freelance editor based in Saigon. For the past 7 years I've been cutting corporate films, podcasts, YouTube videos and social content for clients in Vietnam, Australia and the US.",
-    vi: "Freelance editor ở Sài Gòn. 7 năm qua mình dựng phim doanh nghiệp, podcast, video YouTube và nội dung social cho khách hàng ở Việt Nam, Úc và Mỹ."
+    en: "Freelance editor based in Saigon. For the past 7 years I've been editing corporate films, podcasts, YouTube videos and social content for clients in Vietnam, Australia and the US. For me, editing is more than cutting. I find the story in the footage first, then shape the pace and the music around it so the whole piece flows.",
+    vi: "Freelance editor ở Sài Gòn. 7 năm qua mình dựng phim doanh nghiệp, podcast, video YouTube và nội dung social cho khách hàng ở Việt Nam, Úc và Mỹ. Với mình, dựng phim không chỉ là cắt ghép. Mình tìm câu chuyện trong footage trước, rồi chỉnh nhịp và nhạc theo câu chuyện đó để cả video liền mạch."
   },
+
+
 
   showreel: D("1yoI8w9OHlag_46j1SIuu3kAl9HmMHmyE"),
   portfolioPdf: D("1U70ikarKeNMkWWD6ze_KdaCyOuveB9ed"),
