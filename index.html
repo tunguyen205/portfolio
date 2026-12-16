@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio — Video Editor & Motion Designer</title>
+  <meta name="description" content="Video editing and motion design portfolio: podcasts, vertical shorts, brand films and motion graphics.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Video Editor & Motion Designer — Portfolio">
+  <meta property="og:description" content="Podcasts, vertical shorts, brand films and motion graphics.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b0b0c'/><path d='M12 9l12 7-12 7z' fill='%23ff5a1f'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap&subset=vietnamese" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav" id="top">
+    <a class="brand" href="#top" data-name></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#work" data-i18n="nav.work"></a>
+      <a href="#about" data-i18n="nav.about"></a>
+      <a href="#services" data-i18n="nav.services"></a>
+      <a href="#contact" data-i18n="nav.contact"></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="vi">VI</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="bar"></span><span class="bar"></span>
+      </div>
+      <p class="eyebrow"><span class="rec"></span><span data-role></span> · <span data-location></span></p>
+      <h1 class="hero-title">
+        <span class="line" data-i18n="hero.l1"></span>
+        <span class="line accent" data-i18n="hero.l2"></span>
+      </h1>
+      <p class="hero-tag" data-tagline></p>
+      <div class="hero-cta">
+        <button type="button" class="btn primary" id="reelBtn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          <span data-i18n="hero.reel"></span>
+        </button>
+        <a class="btn ghost" href="#work" data-i18n="hero.work"></a>
+      </div>
+      <div class="timecode" aria-hidden="true"><span id="tc">00:00:00:00</span></div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="section-head">
+        <span class="num">01</span>
+        <h2 data-i18n="work.title"></h2>
+      </div>
+      <div class="filters" id="filters" role="tablist"></div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-head">
+        <span class="num">02</span>
+        <h2 data-i18n="about.title"></h2>
+      </div>
+      <div class="about-body">
+        <div class="about-text" id="aboutText"></div>
+        <div class="stats" id="stats"></div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-head">
+        <span class="num">03</span>
+        <h2 data-i18n="services.title"></h2>
+      </div>
+      <div class="services" id="servicesList"></div>
+      <div class="tools">
+        <span class="tools-label" data-i18n="services.tools"></span>
+        <ul id="tools"></ul>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="section-head">
+        <span class="num">04</span>
+        <h2 data-i18n="contact.title"></h2>
+      </div>
+      <p class="contact-lead" data-i18n="contact.lead"></p>
+      <a class="contact-email" id="email"></a>
+      <ul class="socials" id="socials"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> <span data-name></span></span>
+    <a href="#top" data-i18n="footer.top"></a>
+  </footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-label="Video">
+      <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+      <div class="player" id="player"></div>
+    </div>
+  </div>
+
+  <script src="content.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
