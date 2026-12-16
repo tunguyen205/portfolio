@@ -113,6 +113,7 @@ window.SITE = {
 
     // Podcast
     { title: "Dock & Talk #6: Leadership with Compassion, Don Lam on Balancing Growth and Empathy", client: "Campus Saigon", category: "podcast", url: D("12Dvi9EBuRkfjSBK-N0cQieIe5A_Izmck") },
+    { title: "Dock & Talk #4: Hai Ninh Nguyen on Human-Centric Leadership in Vietnam", client: "Campus Saigon", category: "podcast", url: "https://www.youtube.com/watch?v=9Ib9duMmCVs" },
     { title: "Sự thật về sự nghiệp tuổi trung niên (Ep03)", client: "Tôi & Đi làm sau 30", category: "podcast", url: "https://www.youtube.com/watch?v=syUin6lThjE" },
     { title: "Skyrocket Sales & Avoid Legal Risks: Discover the Game-Changing AI Tool!", client: "Ryan Stewman", category: "podcast", url: "https://www.youtube.com/watch?v=e5uR4-GGiHg" },
     { title: "REal Talk: What's the Future of Hotel Investment in Vietnam?", client: "JLL", category: "podcast", url: D("15ljdpj6xWo9hbC5E0mIkbWAPk5AmlLuH") },
