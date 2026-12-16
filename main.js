@@ -110,7 +110,9 @@
     const links = S.contact.links.filter((l) => l.url);
     if (S.contact.phone) links.unshift({ label: S.contact.phone, url: "tel:" + S.contact.phone.replace(/\s/g, "") });
     $("#socials").innerHTML = links
-      .map((l) => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a></li>`)
+      .map((l) => l.url.startsWith("tel:")
+        ? `<li><a href="${esc(l.url)}">${esc(l.label)}</a></li>`
+        : `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a></li>`)
       .join("");
 
     renderRails();

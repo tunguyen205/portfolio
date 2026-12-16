@@ -107,7 +107,8 @@ window.SITE = {
 
   projects: [
     // Corporate film
-    { title: "Scholarship (EN)", client: "Sacombank", category: "corporate", url: D("1UkNPDZAvOI43gIkUzLy7VIz3igNCkbyj") },
+    { title: "Scholarship Trailer 2026 (EN)", client: "Sacombank", category: "corporate", url: D("1UkNPDZAvOI43gIkUzLy7VIz3igNCkbyj") },
+    { title: "Ươm mầm ước mơ: Scholarship 2022 Recap (Director's Cut)", client: "Sacombank", category: "corporate", url: D("1p9vhXMjqhSM1nUAR73NZ658C5hgHwI14") },
     { title: "Annual Report 2023", client: "Sacombank", category: "corporate", url: D("1lBDE5UOnSJQ3LynusiLuBbdUriaC3JA1") },
     { title: "10 Year Journey", client: "IAA", category: "corporate", url: D("19tPHWZurI2xg4ptpnSAklA8TMQdgaQJj") },
 
@@ -145,8 +146,8 @@ window.SITE = {
   ],
 
   contact: {
-    email: "",
-    phone: "",
+    email: "ngthithanhtu205@gmail.com",
+    phone: "+84 346 511 614",
     links: [
       { label: "LinkedIn", url: "" },
       { label: "Portfolio (Google Drive)", url: "https://drive.google.com/drive/folders/1N8b4_6WHNxGlrk2WrpGmyIfGpxMn2gzs" }
