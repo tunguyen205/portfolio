@@ -25,8 +25,8 @@ window.SITE = {
   },
 
   tagline: {
-    en: "Freelance editor based in Saigon. For the past 7 years I've been editing corporate films, podcasts, YouTube videos and social content for clients in Vietnam, Australia and the US. For me, editing is more than cutting. I find the story in the footage first, then shape the pace and the music around it so the whole piece flows.",
-    vi: "Freelance editor ở Sài Gòn. 7 năm qua mình dựng phim doanh nghiệp, podcast, video YouTube và nội dung social cho khách hàng ở Việt Nam, Úc và Mỹ. Với mình, dựng phim không chỉ là cắt ghép. Mình tìm câu chuyện trong footage trước, rồi chỉnh nhịp và nhạc theo câu chuyện đó để cả video liền mạch."
+    en: "Video editor based in Vietnam. For the past 7 years I've been editing corporate films, podcasts, YouTube videos and social content for clients in Vietnam, Australia and the US. For me, editing is more than cutting. I find the story in the footage first, then shape the pace and the music around it so the whole piece flows.",
+    vi: "Video editor ở Việt Nam. 7 năm qua mình dựng phim doanh nghiệp, podcast, video YouTube và nội dung social cho khách hàng ở Việt Nam, Úc và Mỹ. Với mình, dựng phim không chỉ là cắt ghép. Mình tìm câu chuyện trong footage trước, rồi chỉnh nhịp và nhạc theo câu chuyện đó để cả video liền mạch."
   },
 
 
@@ -130,8 +130,8 @@ window.SITE = {
 
   projects: [
     // Corporate film
-    { title: "Scholarship Trailer 2026 (EN)", client: "Sacombank", category: "corporate", url: D("1UkNPDZAvOI43gIkUzLy7VIz3igNCkbyj") },
-    { title: "Ươm mầm ước mơ: Scholarship 2022 Recap (Director's Cut)", client: "Sacombank", category: "corporate", url: D("1p9vhXMjqhSM1nUAR73NZ658C5hgHwI14") },
+    { title: "Scholarship Trailer 2026 (EN)", client: "Sacombank", category: "corporate", url: D("1UkNPDZAvOI43gIkUzLy7VIz3igNCkbyj"), thumb: "assets/thumbs/1UkNPDZAvOI43gIkUzLy7VIz3igNCkbyj.jpg" },
+    { title: "Ươm mầm ước mơ: Scholarship 2022 Recap (Director's Cut)", client: "Sacombank", category: "corporate", url: D("1p9vhXMjqhSM1nUAR73NZ658C5hgHwI14"), thumb: "assets/thumbs/1p9vhXMjqhSM1nUAR73NZ658C5hgHwI14.jpg" },
     { title: "Annual Report 2023", client: "Sacombank", category: "corporate", url: D("1lBDE5UOnSJQ3LynusiLuBbdUriaC3JA1") },
     { title: "10 Year Journey", client: "IAA", category: "corporate", url: D("19tPHWZurI2xg4ptpnSAklA8TMQdgaQJj") },
 
@@ -140,8 +140,8 @@ window.SITE = {
     { title: "Dock & Talk #4: Hai Ninh Nguyen on Human-Centric Leadership in Vietnam", client: "Campus Saigon", category: "podcast", url: "https://www.youtube.com/watch?v=9Ib9duMmCVs" },
     { title: "Sự thật về sự nghiệp tuổi trung niên (Ep03)", client: "Tôi & Đi làm sau 30", category: "podcast", url: "https://www.youtube.com/watch?v=syUin6lThjE" },
     { title: "Skyrocket Sales & Avoid Legal Risks: Discover the Game-Changing AI Tool!", client: "Ryan Stewman", category: "podcast", url: "https://www.youtube.com/watch?v=e5uR4-GGiHg" },
-    { title: "REal Talk: What's the Future of Hotel Investment in Vietnam?", client: "JLL", category: "podcast", url: D("15ljdpj6xWo9hbC5E0mIkbWAPk5AmlLuH") },
-    { title: "REal Talk: What Are the Key Forces Transforming Vietnam's Industrial & Logistics Market?", client: "JLL", category: "podcast", url: D("1ISjxNlNhjjNxaeQxQixm0-1HNCHEXolI") },
+    { title: "REal Talk: What's the Future of Hotel Investment in Vietnam?", client: "JLL", category: "podcast", url: D("15ljdpj6xWo9hbC5E0mIkbWAPk5AmlLuH"), thumb: "assets/thumbs/15ljdpj6xWo9hbC5E0mIkbWAPk5AmlLuH.jpg" },
+    { title: "REal Talk: What Are the Key Forces Transforming Vietnam's Industrial & Logistics Market?", client: "JLL", category: "podcast", url: D("1ISjxNlNhjjNxaeQxQixm0-1HNCHEXolI"), thumb: "assets/thumbs/1ISjxNlNhjjNxaeQxQixm0-1HNCHEXolI.jpg" },
 
     // Talking head
     { title: "Business Law Firm", client: "YN & Associates", category: "talking", url: D("1UBRfXYU38lnVquHW1Tn4akEHz4p-9y-U") },
@@ -152,8 +152,8 @@ window.SITE = {
 
     // MICE — Interviews
     { title: "KOL #1 Interview", client: "Appasamy", category: "interview", url: D("1G74VO9miSdh_xqy1GnFecu9wf4KTY6Aq") },
-    { title: "Turning Data Into Daily Practice", client: "Dr. Obeda Kailani & Dr. Ahmed Elshinnawi", category: "interview", url: D("1pZ_Ib2lPloZ4x7kSNA9B6u7RKjW5J_-l") },
-    { title: "Presbyopia in Focus: Patient Profiling & IOL Selection", client: "Drs. Francesco Carones & Andrea Janeková", category: "interview", url: D("1N6_qQeQ4uSSEObPn4xTv5OHhmaXA7NGA") },
+    { title: "Turning Data Into Daily Practice", client: "Dr. Obeda Kailani & Dr. Ahmed Elshinnawi", category: "interview", url: D("1pZ_Ib2lPloZ4x7kSNA9B6u7RKjW5J_-l"), thumb: "assets/thumbs/1pZ_Ib2lPloZ4x7kSNA9B6u7RKjW5J_-l.jpg" },
+    { title: "Presbyopia in Focus: Patient Profiling & IOL Selection", client: "Drs. Francesco Carones & Andrea Janeková", category: "interview", url: D("1N6_qQeQ4uSSEObPn4xTv5OHhmaXA7NGA"), thumb: "assets/thumbs/1N6_qQeQ4uSSEObPn4xTv5OHhmaXA7NGA.jpg" },
     { title: "Interventional Glaucoma: Future Mainstream Treatment", client: "Glaukos · Dr. Jasper Wong", category: "interview", url: D("1vVATTmzx26T7G492sPPuhipONq2IZKLy") },
 
     // Event highlight + Social media shorts
@@ -161,11 +161,11 @@ window.SITE = {
     { title: "KOL Interview Sizzle Reel", client: "AOC Da Nang", category: "social", url: D("1f8zByNLBNlciN6htXHlpubx6dujLxl8v") },
     { title: "Social Media Short #1", client: "AOC Da Nang", category: "social", url: D("1TAjoHxRAU7sGUDMNSIuZorlHIPI_3Ae3") },
     { title: "Social Media Short #2", client: "AOC Da Nang", category: "social", url: D("1U5UPvOQxdyKeYTlfB3afqVpuV2eA2KQ0") },
-    { title: "Axi Select", client: "Axi", category: "reels", vertical: true, url: D("1W-PeCNr4BRKakKcuouzQB74Cn2Ik0OA8") },
+    { title: "Axi Select", client: "Axi", category: "reels", vertical: true, url: D("1W-PeCNr4BRKakKcuouzQB74Cn2Ik0OA8"), thumb: "assets/thumbs/1W-PeCNr4BRKakKcuouzQB74Cn2Ik0OA8.jpg" },
     { title: "Reel 2", client: "YN & Associates", category: "reels", vertical: true, url: D("1Z9I3uBO_MlqoUFf1vgZkU3yg3RT9MLFF") },
-    { title: "Social Reel 1", client: "SRV", category: "reels", vertical: true, url: D("1-2zuv1Bz0Rv3nfoLFYPrChnFhStFAkuQ") },
-    { title: "Social Reel 2", client: "SRV", category: "reels", vertical: true, url: D("1s4YcTghDQ1RnhIpJJdKK3oqpsB9AScww") },
-    { title: "Social Reel 3", client: "SRV", category: "reels", vertical: true, url: D("1RllJlMnGnafA74GqC3twCGqDPH6shDj8") }
+    { title: "Social Reel 1", client: "SVR", category: "reels", vertical: true, url: D("1-2zuv1Bz0Rv3nfoLFYPrChnFhStFAkuQ") },
+    { title: "Social Reel 2", client: "SVR", category: "reels", vertical: true, url: D("1s4YcTghDQ1RnhIpJJdKK3oqpsB9AScww") },
+    { title: "Social Reel 3", client: "SVR", category: "reels", vertical: true, url: D("1RllJlMnGnafA74GqC3twCGqDPH6shDj8"), thumb: "assets/thumbs/1RllJlMnGnafA74GqC3twCGqDPH6shDj8.jpg" }
   ],
 
   contact: {
