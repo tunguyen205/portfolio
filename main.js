@@ -33,7 +33,6 @@
   };
 
   let lang = localStorage.getItem("lang") || ((navigator.language || "").startsWith("vi") ? "vi" : "en");
-  let filter = "all";
 
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -114,42 +113,78 @@
       .map((l) => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a></li>`)
       .join("");
 
-    renderFilters();
-    renderGrid();
+    renderRails();
   }
 
-  function renderFilters() {
-    const used = new Set(S.projects.map((p) => p.category));
-    const keys = Object.keys(S.categories).filter((k) => k === "all" || used.has(k));
-    $("#filters").innerHTML = keys
-      .map((k) => `<button type="button" role="tab" data-filter="${k}" class="${k === filter ? "active" : ""}" aria-selected="${k === filter}">${esc(t(S.categories[k]))}</button>`)
-      .join("");
+  function cardHTML(p) {
+    const th = thumbFor(p);
+    const playable = parseVideo(p.url);
+    const media = th
+      ? `<img src="${esc(th)}" alt="${esc(p.title)}" loading="lazy" draggable="false" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'placeholder',textContent:'▶'}))">`
+      : `<div class="placeholder">${esc(UI[lang]["card.soon"])}</div>`;
+    return `
+      <button type="button" class="card ${p.vertical ? "vertical" : ""}" ${playable ? `data-url="${esc(p.url)}"` : "disabled"}>
+        <div class="card-media">
+          ${media}
+          ${playable ? `<span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>` : ""}
+        </div>
+        <div class="card-info">
+          <h3>${esc(p.title)}</h3>
+          <p>${esc(p.client)}${p.year ? " · " + esc(p.year) : ""}</p>
+        </div>
+      </button>`;
   }
 
-  function renderGrid() {
-    $("#grid").innerHTML = S.projects
-      .map((p) => {
-        const th = thumbFor(p);
-        const playable = parseVideo(p.url);
-        const media = th
-          ? `<img src="${esc(th)}" alt="${esc(p.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'placeholder',textContent:'▶'}))">`
-          : `<div class="placeholder">${esc(UI[lang]["card.soon"])}</div>`;
+  function renderRails() {
+    const arrow = (dir) => `<button type="button" class="rail-arrow" data-dir="${dir}" aria-label="${dir < 0 ? "Previous" : "Next"}"><svg viewBox="0 0 24 24"><path d="${dir < 0 ? "M15 5l-7 7 7 7" : "M9 5l7 7-7 7"}"/></svg></button>`;
+    $("#rails").innerHTML = Object.keys(S.categories)
+      .filter((k) => k !== "all")
+      .map((k) => {
+        const items = S.projects.filter((p) => p.category === k);
+        if (!items.length) return "";
         return `
-        <button type="button" class="card reveal ${p.vertical ? "vertical" : ""} ${filter !== "all" && p.category !== filter ? "hide" : ""}"
-          data-cat="${esc(p.category)}" ${playable ? `data-url="${esc(p.url)}"` : "disabled"}>
-          <div class="card-media">
-            ${media}
-            <span class="tag">${esc(t(S.categories[p.category]) || p.category)}</span>
-            ${playable ? `<span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>` : ""}
+        <div class="rail reveal">
+          <div class="rail-head">
+            <h3>${esc(t(S.categories[k]))}<sup>${items.length}</sup></h3>
+            <div class="rail-nav">${arrow(-1)}${arrow(1)}</div>
           </div>
-          <div class="card-info">
-            <div><h3>${esc(p.title)}</h3><p>${esc(p.client)}</p></div>
-            ${p.year ? `<span class="year">${esc(p.year)}</span>` : ""}
-          </div>
-        </button>`;
+          <div class="track">${items.map(cardHTML).join("")}</div>
+        </div>`;
       })
       .join("");
+    $$(".track").forEach(setupTrack);
     observeReveals();
+  }
+
+  // drag to scroll + arrow state
+  function setupTrack(track) {
+    const rail = track.closest(".rail");
+    const update = () => {
+      const max = track.scrollWidth - track.clientWidth - 2;
+      rail.querySelector('[data-dir="-1"]').disabled = track.scrollLeft <= 2;
+      rail.querySelector('[data-dir="1"]').disabled = track.scrollLeft >= max;
+      rail.classList.toggle("no-scroll", max <= 0);
+    };
+    track.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    setTimeout(update, 50);
+
+    let down = false, startX = 0, startLeft = 0, moved = false;
+    track.addEventListener("pointerdown", (e) => {
+      if (e.pointerType !== "mouse") return;
+      down = true; moved = false; startX = e.clientX; startLeft = track.scrollLeft;
+    });
+    window.addEventListener("pointermove", (e) => {
+      if (!down) return;
+      const dx = e.clientX - startX;
+      if (Math.abs(dx) > 5) { moved = true; track.classList.add("dragging"); }
+      if (moved) track.scrollLeft = startLeft - dx;
+    });
+    window.addEventListener("pointerup", () => {
+      if (!down) return;
+      down = false; track.classList.remove("dragging");
+      if (moved) track.addEventListener("click", (ev) => { ev.stopPropagation(); ev.preventDefault(); }, { capture: true, once: true });
+    });
   }
 
   // ---------- modal ----------
@@ -182,11 +217,10 @@
     const langBtn = e.target.closest("[data-lang]");
     if (langBtn) { lang = langBtn.dataset.lang; localStorage.setItem("lang", lang); renderStatic(); return; }
 
-    const f = e.target.closest("[data-filter]");
-    if (f) {
-      filter = f.dataset.filter;
-      $$("#filters button").forEach((b) => { const on = b === f; b.classList.toggle("active", on); b.setAttribute("aria-selected", on); });
-      $$(".card").forEach((c) => c.classList.toggle("hide", filter !== "all" && c.dataset.cat !== filter));
+    const arrowBtn = e.target.closest(".rail-arrow");
+    if (arrowBtn) {
+      const track = arrowBtn.closest(".rail").querySelector(".track");
+      track.scrollBy({ left: Number(arrowBtn.dataset.dir) * track.clientWidth * 0.85, behavior: "smooth" });
       return;
     }
 

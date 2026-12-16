@@ -98,6 +98,7 @@ window.SITE = {
   categories: {
     all: { en: "All", vi: "Tất cả" },
     corporate: { en: "Corporate film", vi: "Phim doanh nghiệp" },
+    reels: { en: "Reels & shorts", vi: "Reels & shorts" },
     podcast: { en: "Podcast", vi: "Podcast" },
     talking: { en: "Talking head", vi: "Talking head" },
     interview: { en: "Interviews", vi: "Phỏng vấn" },
@@ -128,15 +129,15 @@ window.SITE = {
     { title: "Interventional Glaucoma", client: "Glaukos · Dr. Jasper Wong", category: "interview", url: D("1vVATTmzx26T7G492sPPuhipONq2IZKLy") },
 
     // Event highlight + Social media shorts
-    { title: "Event Highlight", client: "YN & Associates", category: "social", url: D("1VNJoDj98DxCAz-io6_bqQOvyKnukU35O") },
+    { title: "Event Highlight", client: "YN & Associates", category: "reels", vertical: true, url: D("1VNJoDj98DxCAz-io6_bqQOvyKnukU35O") },
     { title: "KOL Interview Sizzle Reel", client: "AOC Da Nang", category: "social", url: D("1f8zByNLBNlciN6htXHlpubx6dujLxl8v") },
     { title: "Social Media Short #1", client: "AOC Da Nang", category: "social", url: D("1TAjoHxRAU7sGUDMNSIuZorlHIPI_3Ae3") },
     { title: "Social Media Short #2", client: "AOC Da Nang", category: "social", url: D("1U5UPvOQxdyKeYTlfB3afqVpuV2eA2KQ0") },
-    { title: "Reel", client: "AXI", category: "social", vertical: true, url: D("1W-PeCNr4BRKakKcuouzQB74Cn2Ik0OA8") },
-    { title: "KB01 (9:16)", client: "YN & Associates", category: "social", vertical: true, url: D("1Z9I3uBO_MlqoUFf1vgZkU3yg3RT9MLFF") },
-    { title: "Social Reel 1", client: "SRV", category: "social", url: D("1-2zuv1Bz0Rv3nfoLFYPrChnFhStFAkuQ") },
-    { title: "Social Reel 2", client: "SRV", category: "social", url: D("1s4YcTghDQ1RnhIpJJdKK3oqpsB9AScww") },
-    { title: "Social Reel 3", client: "SRV", category: "social", url: D("1RllJlMnGnafA74GqC3twCGqDPH6shDj8") }
+    { title: "Reel", client: "AXI", category: "reels", vertical: true, url: D("1W-PeCNr4BRKakKcuouzQB74Cn2Ik0OA8") },
+    { title: "KB01 (9:16)", client: "YN & Associates", category: "reels", vertical: true, url: D("1Z9I3uBO_MlqoUFf1vgZkU3yg3RT9MLFF") },
+    { title: "Social Reel 1", client: "SRV", category: "reels", vertical: true, url: D("1-2zuv1Bz0Rv3nfoLFYPrChnFhStFAkuQ") },
+    { title: "Social Reel 2", client: "SRV", category: "reels", vertical: true, url: D("1s4YcTghDQ1RnhIpJJdKK3oqpsB9AScww") },
+    { title: "Social Reel 3", client: "SRV", category: "reels", vertical: true, url: D("1RllJlMnGnafA74GqC3twCGqDPH6shDj8") }
   ],
 
   contact: {
