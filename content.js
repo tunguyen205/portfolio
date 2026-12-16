@@ -72,7 +72,7 @@ window.SITE = {
     }
   ],
 
-  clients: ["Sacombank", "Vietbank", "JLL", "Glaukos", "Campus Saigon", "AXI", "YN & Associates", "AOC Da Nang"],
+  clients: ["Sacombank", "Vietbank", "JLL", "Glaukos", "Campus Saigon", "Axi", "YN & Associates", "AOC Da Nang"],
 
   services: [
     {
@@ -107,34 +107,37 @@ window.SITE = {
 
   projects: [
     // Corporate film
-    { title: "Scholarship Film (EN)", client: "Sacombank", category: "corporate", url: D("1UkNPDZAvOI43gIkUzLy7VIz3igNCkbyj") },
+    { title: "Scholarship (EN)", client: "Sacombank", category: "corporate", url: D("1UkNPDZAvOI43gIkUzLy7VIz3igNCkbyj") },
+    { title: "Annual Report 2023", client: "Sacombank", category: "corporate", url: D("1lBDE5UOnSJQ3LynusiLuBbdUriaC3JA1") },
     { title: "10 Year Journey", client: "IAA", category: "corporate", url: D("19tPHWZurI2xg4ptpnSAklA8TMQdgaQJj") },
 
     // Podcast
-    { title: "Dock & Talk #6: Leadership with Compassion", client: "Campus Saigon", category: "podcast", url: D("12Dvi9EBuRkfjSBK-N0cQieIe5A_Izmck") },
-    { title: "REal Talk: The future of hotel investment in Vietnam", client: "JLL", category: "podcast", url: D("15ljdpj6xWo9hbC5E0mIkbWAPk5AmlLuH") },
-    { title: "REal Talk: Vietnam's Industrial & Logistics market", client: "JLL", category: "podcast", url: D("1ISjxNlNhjjNxaeQxQixm0-1HNCHEXolI") },
+    { title: "Dock & Talk #6: Leadership with Compassion, Don Lam on Balancing Growth and Empathy", client: "Campus Saigon", category: "podcast", url: D("12Dvi9EBuRkfjSBK-N0cQieIe5A_Izmck") },
+    { title: "Sự thật về sự nghiệp tuổi trung niên (Ep03)", client: "Tôi & Đi làm sau 30", category: "podcast", url: "https://www.youtube.com/watch?v=syUin6lThjE" },
+    { title: "Skyrocket Sales & Avoid Legal Risks: Discover the Game-Changing AI Tool!", client: "Ryan Stewman", category: "podcast", url: "https://www.youtube.com/watch?v=e5uR4-GGiHg" },
+    { title: "REal Talk: What's the Future of Hotel Investment in Vietnam?", client: "JLL", category: "podcast", url: D("15ljdpj6xWo9hbC5E0mIkbWAPk5AmlLuH") },
+    { title: "REal Talk: What Are the Key Forces Transforming Vietnam's Industrial & Logistics Market?", client: "JLL", category: "podcast", url: D("1ISjxNlNhjjNxaeQxQixm0-1HNCHEXolI") },
 
     // Talking head
-    { title: "KB01", client: "YN & Associates", category: "talking", url: D("1UBRfXYU38lnVquHW1Tn4akEHz4p-9y-U") },
-    { title: "Explainer", client: "AXI", category: "talking", url: D("1UC3G4sUvbGlWnK4jdNYhHOYfDBpHB7l0") },
-    { title: "Why I Recommend Blogging to Every Law Firm", client: "YouTube creator (US)", category: "talking", url: D("1jSkkXGOgsX21_ux1RYSJoIigGnY-7Gng") },
+    { title: "Business Law Firm", client: "YN & Associates", category: "talking", url: D("1UBRfXYU38lnVquHW1Tn4akEHz4p-9y-U") },
+    { title: "Axi Select Explained in 10 Minutes", client: "Axi", category: "talking", url: D("1UC3G4sUvbGlWnK4jdNYhHOYfDBpHB7l0") },
+    { title: "Why I Recommend Blogging to Every Law Firm (Even If It Takes Time)", client: "YouTube creator (US)", category: "talking", url: D("1jSkkXGOgsX21_ux1RYSJoIigGnY-7Gng") },
     { title: "Why Every Business Owner Needs to Think Like an SEO Strategist", client: "YouTube creator (US)", category: "talking", url: D("1a5iwFlPgpVu5MnBA9pZxDLTumPFKVsdd") },
-    { title: "The Ultimate Guide to Apple Notes", client: "YouTube creator (US)", category: "talking", url: D("1XjasqKElaVeLW5AF8RqRTj2-OR0J67Ea") },
+    { title: "The Ultimate Guide to Apple Notes: 32 Features to Streamline Your Day", client: "YouTube creator (US)", category: "talking", url: D("1XjasqKElaVeLW5AF8RqRTj2-OR0J67Ea") },
 
     // MICE — Interviews
     { title: "KOL #1 Interview", client: "Appasamy", category: "interview", url: D("1G74VO9miSdh_xqy1GnFecu9wf4KTY6Aq") },
     { title: "Turning Data Into Daily Practice", client: "Dr. Obeda Kailani & Dr. Ahmed Elshinnawi", category: "interview", url: D("1pZ_Ib2lPloZ4x7kSNA9B6u7RKjW5J_-l") },
-    { title: "Presbyopia in Focus", client: "Drs. Francesco Carones & Andrea Janeková", category: "interview", url: D("1N6_qQeQ4uSSEObPn4xTv5OHhmaXA7NGA") },
-    { title: "Interventional Glaucoma", client: "Glaukos · Dr. Jasper Wong", category: "interview", url: D("1vVATTmzx26T7G492sPPuhipONq2IZKLy") },
+    { title: "Presbyopia in Focus: Patient Profiling & IOL Selection", client: "Drs. Francesco Carones & Andrea Janeková", category: "interview", url: D("1N6_qQeQ4uSSEObPn4xTv5OHhmaXA7NGA") },
+    { title: "Interventional Glaucoma: Future Mainstream Treatment", client: "Glaukos · Dr. Jasper Wong", category: "interview", url: D("1vVATTmzx26T7G492sPPuhipONq2IZKLy") },
 
     // Event highlight + Social media shorts
-    { title: "Social Video", client: "YN & Associates", category: "reels", vertical: true, url: D("1VNJoDj98DxCAz-io6_bqQOvyKnukU35O") },
+    { title: "Reel 1", client: "YN & Associates", category: "reels", vertical: true, url: D("1VNJoDj98DxCAz-io6_bqQOvyKnukU35O") },
     { title: "KOL Interview Sizzle Reel", client: "AOC Da Nang", category: "social", url: D("1f8zByNLBNlciN6htXHlpubx6dujLxl8v") },
     { title: "Social Media Short #1", client: "AOC Da Nang", category: "social", url: D("1TAjoHxRAU7sGUDMNSIuZorlHIPI_3Ae3") },
     { title: "Social Media Short #2", client: "AOC Da Nang", category: "social", url: D("1U5UPvOQxdyKeYTlfB3afqVpuV2eA2KQ0") },
-    { title: "Reel", client: "AXI", category: "reels", vertical: true, url: D("1W-PeCNr4BRKakKcuouzQB74Cn2Ik0OA8") },
-    { title: "KB01 (9:16)", client: "YN & Associates", category: "reels", vertical: true, url: D("1Z9I3uBO_MlqoUFf1vgZkU3yg3RT9MLFF") },
+    { title: "Axi Select", client: "Axi", category: "reels", vertical: true, url: D("1W-PeCNr4BRKakKcuouzQB74Cn2Ik0OA8") },
+    { title: "Reel 2", client: "YN & Associates", category: "reels", vertical: true, url: D("1Z9I3uBO_MlqoUFf1vgZkU3yg3RT9MLFF") },
     { title: "Social Reel 1", client: "SRV", category: "reels", vertical: true, url: D("1-2zuv1Bz0Rv3nfoLFYPrChnFhStFAkuQ") },
     { title: "Social Reel 2", client: "SRV", category: "reels", vertical: true, url: D("1s4YcTghDQ1RnhIpJJdKK3oqpsB9AScww") },
     { title: "Social Reel 3", client: "SRV", category: "reels", vertical: true, url: D("1RllJlMnGnafA74GqC3twCGqDPH6shDj8") }
