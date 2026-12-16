@@ -81,8 +81,8 @@ window.SITE = {
       role: { en: "Freelance Video Editor", vi: "Freelance Video Editor" },
       place: { en: "Remote", vi: "Làm việc từ xa" },
       text: {
-        en: "Editing for Playstack LLC, Media MICE and other clients in Vietnam, Australia and the US.",
-        vi: "Dựng phim cho Playstack LLC, Media MICE và các khách hàng khác ở Việt Nam, Úc và Mỹ."
+        en: "End-to-end post-production for clients including Playstack LLC and Media MICE, along with brands and creators in Vietnam, Australia and the US. Projects cover editing, sound, color and motion graphics, delivered remotely across time zones.",
+        vi: "Đảm nhận trọn gói hậu kỳ cho các khách hàng như Playstack LLC, Media MICE, cùng nhiều thương hiệu và nhà sáng tạo nội dung tại Việt Nam, Úc và Mỹ. Công việc gồm dựng phim, âm thanh, chỉnh màu và motion graphics, làm việc từ xa với nhiều múi giờ."
       }
     },
     {
@@ -90,13 +90,12 @@ window.SITE = {
       role: { en: "Senior Video Editor, G92 Media", vi: "Senior Video Editor, G92 Media" },
       place: { en: "Saigon, Vietnam", vi: "Sài Gòn, Việt Nam" },
       text: {
-        en: "Edited videos for major companies and organizations, including Sacombank, Vietbank, Kühne Logistics University (Germany) and JLL.",
-        vi: "Dựng video cho các doanh nghiệp và tổ chức lớn như Sacombank, Vietbank, Đại học Kühne Logistics (Đức) và JLL."
+        en: "Senior editor on corporate films, event coverage and digital content for major clients in Vietnam and abroad, including Sacombank, Vietbank, JLL and Kühne Logistics University (Germany).",
+        vi: "Editor chính cho các dự án phim doanh nghiệp, video sự kiện và nội dung digital của nhiều khách hàng lớn trong và ngoài nước như Sacombank, Vietbank, JLL và Đại học Kühne Logistics (Đức)."
       }
     }
   ],
 
-  clients: ["Sacombank", "Vietbank", "JLL", "KLU", "Playstack", "Media MICE", "Glaukos", "Axi", "YN & Associates", "AOC Da Nang"],
 
   services: [
     {

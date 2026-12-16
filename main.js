@@ -85,7 +85,6 @@
     $("#experience").innerHTML = (S.experience || [])
       .map((x) => `<li class="job"><span class="when">${esc(t(x.when))}</span><div><h3>${esc(t(x.role))}</h3><span class="place">${esc(t(x.place))}</span><p>${esc(t(x.text))}</p></div></li>`)
       .join("");
-    $("#clients").innerHTML = (S.clients || []).map((c) => `<li>${esc(c)}</li>`).join("");
     $("#processList").innerHTML = (S.process || [])
       .map((s2, i) => `<li class="step"><span class="idx">${String(i + 1).padStart(2, "0")}</span><h3>${esc(t(s2.title))}</h3><p>${esc(t(s2.text))}</p></li>`)
       .join("");
@@ -248,6 +247,6 @@
   })(start);
 
   $("#year").textContent = new Date().getFullYear();
-  $$(".section-head, .about-body, .experience, .clients, .process, .services, .tools, .contact-lead, .contact-email, .socials").forEach((el) => el.classList.add("reveal"));
+  $$(".section-head, .about-body, .experience, .process, .services, .tools, .contact-lead, .contact-email, .socials").forEach((el) => el.classList.add("reveal"));
   renderStatic();
 })();
