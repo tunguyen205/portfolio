@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Portfolio — Video Editor & Motion Designer</title>
-  <meta name="description" content="Video editing and motion design portfolio: podcasts, vertical shorts, brand films and motion graphics.">
+  <title>Tú Nguyễn | Freelance Video Editor</title>
+  <meta name="description" content="Tú Nguyễn, freelance video editor in Saigon. Corporate films, podcasts, social video and event recaps for clients in Vietnam, Australia and the US.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Video Editor & Motion Designer — Portfolio">
-  <meta property="og:description" content="Podcasts, vertical shorts, brand films and motion graphics.">
+  <meta property="og:title" content="Tú Nguyễn | Freelance Video Editor">
+  <meta property="og:description" content="Corporate films, podcasts, social video and event recaps.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b0b0c'/><path d='M12 9l12 7-12 7z' fill='%23ff5a1f'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,6 +22,7 @@
     <nav class="nav-links" aria-label="Main">
       <a href="#work" data-i18n="nav.work"></a>
       <a href="#about" data-i18n="nav.about"></a>
+      <a href="#process" data-i18n="nav.process"></a>
       <a href="#services" data-i18n="nav.services"></a>
       <a href="#contact" data-i18n="nav.contact"></a>
     </nav>
@@ -38,8 +39,8 @@
       </div>
       <p class="eyebrow"><span class="rec"></span><span data-role></span> · <span data-location></span></p>
       <h1 class="hero-title">
-        <span class="line" data-i18n="hero.l1"></span>
-        <span class="line accent" data-i18n="hero.l2"></span>
+        <span class="line" id="h1a"></span>
+        <span class="line accent" id="h1b"></span>
       </h1>
       <p class="hero-tag" data-tagline></p>
       <div class="hero-cta">
@@ -48,6 +49,7 @@
           <span data-i18n="hero.reel"></span>
         </button>
         <a class="btn ghost" href="#work" data-i18n="hero.work"></a>
+        <a class="btn ghost" id="pdfBtn" target="_blank" rel="noopener" data-i18n="hero.pdf"></a>
       </div>
       <div class="timecode" aria-hidden="true"><span id="tc">00:00:00:00</span></div>
     </section>
@@ -70,11 +72,23 @@
         <div class="about-text" id="aboutText"></div>
         <div class="stats" id="stats"></div>
       </div>
+      <div class="clients">
+        <span class="tools-label" data-i18n="about.clients"></span>
+        <ul id="clients"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="section-head">
+        <span class="num">03</span>
+        <h2 data-i18n="process.title"></h2>
+      </div>
+      <ol class="process" id="processList"></ol>
     </section>
 
     <section class="section" id="services">
       <div class="section-head">
-        <span class="num">03</span>
+        <span class="num">04</span>
         <h2 data-i18n="services.title"></h2>
       </div>
       <div class="services" id="servicesList"></div>
@@ -86,7 +100,7 @@
 
     <section class="section contact" id="contact">
       <div class="section-head">
-        <span class="num">04</span>
+        <span class="num">05</span>
         <h2 data-i18n="contact.title"></h2>
       </div>
       <p class="contact-lead" data-i18n="contact.lead"></p>

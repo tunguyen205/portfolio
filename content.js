@@ -3,90 +3,148 @@
   EDIT THIS FILE TO UPDATE YOUR PORTFOLIO
   ============================================================
   - Text fields have an English (en) and Vietnamese (vi) version.
-  - For videos, paste the full YouTube or Vimeo link in "url".
-    Thumbnails are pulled automatically from YouTube.
-    For Vimeo (or to use your own still), set "thumb" to an image
-    path, e.g. "assets/my-still.jpg".
-  - Leave "url" empty ("") to show a placeholder card.
+  - Videos: paste a Google Drive, YouTube or Vimeo link in "url".
+    Google Drive files must be shared as "Anyone with the link".
+    Thumbnails are pulled automatically from Drive and YouTube.
+    To use your own still, set "thumb" to an image path, e.g. "assets/still.jpg".
+  - "vertical: true" for 9:16 videos (they play in a tall player).
   - "category" must match one of the keys in "categories".
 */
 
-window.SITE = {
-  name: "Your Name",
-  role: { en: "Video Editor & Motion Designer", vi: "Dựng phim & Motion Designer" },
-  location: { en: "Ho Chi Minh City, Vietnam", vi: "TP. Hồ Chí Minh, Việt Nam" },
+const D = (id) => `https://drive.google.com/file/d/${id}/view`;
 
-  tagline: {
-    en: "I cut stories that move — podcasts, shorts, brand films and motion that land on the beat.",
-    vi: "Tôi dựng những câu chuyện có nhịp — podcast, video ngắn, phim thương hiệu và motion chạm đúng beat."
+window.SITE = {
+  name: "Tú Nguyễn",
+  role: { en: "Freelance Video Editor", vi: "Freelance Video Editor" },
+  location: { en: "Saigon, Vietnam", vi: "Sài Gòn, Việt Nam" },
+
+  // Big title on the first screen (two lines, the second is orange)
+  headline: {
+    en: ["Tú Nguyễn", "Video editor"],
+    vi: ["Tú Nguyễn", "Video editor"]
   },
 
-  // Full showreel link (YouTube or Vimeo). Leave "" to hide the play button.
-  showreel: "",
+  tagline: {
+    en: "Freelance editor based in Saigon. For the past 7 years I've been cutting corporate films, podcasts, YouTube videos and social content for clients in Vietnam, Australia and the US.",
+    vi: "Freelance editor ở Sài Gòn. 7 năm qua mình dựng phim doanh nghiệp, podcast, video YouTube và nội dung social cho khách hàng ở Việt Nam, Úc và Mỹ."
+  },
+
+  showreel: D("1yoI8w9OHlag_46j1SIuu3kAl9HmMHmyE"),
+  portfolioPdf: D("1U70ikarKeNMkWWD6ze_KdaCyOuveB9ed"),
 
   about: {
     en: [
-      "I'm a video editor and motion designer at G92 Media, working on podcasts, corporate films, vertical shorts and brand intros.",
-      "My focus is pacing: finding the hook, cutting on the beat, and adding motion only where it makes the story clearer."
+      "I take projects from raw footage to final export. That means sorting and syncing multicam, finding the story, then sound, color and graphics.",
+      "I've worked with Sacombank and Vietbank, and with a few US-based YouTubers and podcasters. I'm registered as a freelance business, so invoicing is simple and you work with me directly. I work remotely and I'm used to different time zones."
     ],
     vi: [
-      "Tôi là editor và motion designer tại G92 Media, làm podcast, phim doanh nghiệp, video ngắn dọc và intro thương hiệu.",
-      "Điều tôi chú trọng là nhịp phim: tìm được hook, cắt theo beat, và chỉ thêm motion khi nó giúp câu chuyện rõ hơn."
+      "Mình nhận dự án từ footage thô cho đến file xuất cuối: sắp xếp và sync multicam, tìm câu chuyện, rồi làm âm thanh, màu và đồ họa.",
+      "Mình đã làm cho Sacombank, Vietbank và một số YouTuber, podcaster ở Mỹ. Mình có đăng ký hộ kinh doanh nên xuất hóa đơn đơn giản, và bạn làm việc trực tiếp với mình. Mình làm việc từ xa và quen với chuyện lệch múi giờ."
     ]
   },
 
   stats: [
-    { value: "5+", label: { en: "Years editing", vi: "Năm kinh nghiệm" } },
-    { value: "300+", label: { en: "Videos delivered", vi: "Video đã hoàn thành" } },
-    { value: "40+", label: { en: "Brands & clients", vi: "Thương hiệu & khách hàng" } }
+    { value: "7+", label: { en: "years editing", vi: "năm dựng phim" } },
+    { value: "3", label: { en: "countries: Vietnam, Australia, US", vi: "quốc gia: Việt Nam, Úc, Mỹ" } }
   ],
 
-  services: [
+  // "How I work"
+  process: [
     {
-      title: { en: "Podcast & interview editing", vi: "Dựng podcast & phỏng vấn" },
-      text: { en: "Multicam cuts, clean audio, subtitles and trailers.", vi: "Dựng multicam, xử lý âm thanh, phụ đề và trailer." }
+      title: { en: "Brief and footage", vi: "Brief và footage" },
+      text: { en: "I read the brief and script, then watch all the footage before I cut anything.", vi: "Mình đọc brief, kịch bản, rồi xem hết footage trước khi bắt đầu dựng." }
     },
     {
-      title: { en: "Vertical shorts", vi: "Video ngắn dọc" },
-      text: { en: "Reels, TikTok and Shorts with hooks, reframing and captions.", vi: "Reels, TikTok, Shorts với hook, reframe 9:16 và phụ đề." }
+      title: { en: "Rough cut", vi: "Bản dựng thô" },
+      text: { en: "Story and pacing come first. For social videos I work out the opening early, because the first few seconds decide whether people keep watching.", vi: "Ưu tiên câu chuyện và nhịp trước. Với video social, mình chốt phần mở đầu sớm vì vài giây đầu quyết định người ta có xem tiếp hay không." }
     },
     {
-      title: { en: "Motion graphics", vi: "Motion graphics" },
-      text: { en: "Intros, kinetic type, lower thirds and logo animation.", vi: "Intro, kinetic typography, lower third và logo animation." }
+      title: { en: "Sound and finishing", vi: "Âm thanh và hoàn thiện" },
+      text: { en: "Dialogue cleanup, music, graphics and color, plus small VFX fixes when a shot needs it.", vi: "Xử lý thoại, nhạc, đồ họa, màu, và sửa VFX nhỏ khi cảnh cần." }
     },
     {
-      title: { en: "Brand & corporate films", vi: "Phim thương hiệu & doanh nghiệp" },
-      text: { en: "From raw footage to a finished film, color and sound included.", vi: "Từ footage thô đến bản hoàn chỉnh, bao gồm màu và âm thanh." }
+      title: { en: "Feedback", vi: "Góp ý" },
+      text: { en: "I share review links and turn notes around quickly, whether they come from the director, the producer or the client.", vi: "Mình gửi link duyệt và sửa nhanh theo góp ý, dù từ đạo diễn, producer hay khách hàng." }
+    },
+    {
+      title: { en: "Delivery", vi: "Bàn giao" },
+      text: { en: "Exports for each platform (16:9, 9:16, with or without subtitles), on time. I keep project files organized and archived, so re-edits later are easy.", vi: "Xuất đúng định dạng từng nền tảng (16:9, 9:16, có hoặc không phụ đề), đúng hạn. Project được lưu trữ gọn gàng để sau này sửa lại cũng dễ." }
     }
   ],
 
-  tools: ["Premiere Pro", "DaVinci Resolve", "After Effects", "Photoshop", "Audition"],
+  clients: ["Sacombank", "Vietbank", "JLL", "Glaukos", "Campus Saigon", "AXI", "YN & Associates", "AOC Da Nang"],
+
+  services: [
+    {
+      title: { en: "Corporate films", vi: "Phim doanh nghiệp" },
+      text: { en: "Brand stories, company milestones, explainers.", vi: "Phim thương hiệu, phim kỷ niệm, video giới thiệu." }
+    },
+    {
+      title: { en: "YouTube and podcasts", vi: "YouTube và podcast" },
+      text: { en: "Multicam episodes, talking-head videos, clean audio and on-screen graphics.", vi: "Tập multicam, video talking head, âm thanh sạch và đồ họa trên màn hình." }
+    },
+    {
+      title: { en: "Social video", vi: "Video social" },
+      text: { en: "Reels, Shorts and TikToks cut from longer content or made from scratch, with captions.", vi: "Reels, Shorts, TikTok cắt từ nội dung dài hoặc dựng mới, có phụ đề." }
+    },
+    {
+      title: { en: "Events and interviews", vi: "Sự kiện và phỏng vấn" },
+      text: { en: "Event recaps, sizzle reels and expert interviews.", vi: "Video tổng kết sự kiện, sizzle reel và phỏng vấn chuyên gia." }
+    }
+  ],
+
+  tools: ["Premiere Pro", "DaVinci Resolve", "After Effects", "Audition"],
 
   categories: {
     all: { en: "All", vi: "Tất cả" },
+    corporate: { en: "Corporate film", vi: "Phim doanh nghiệp" },
     podcast: { en: "Podcast", vi: "Podcast" },
-    shorts: { en: "Shorts", vi: "Video ngắn" },
-    motion: { en: "Motion", vi: "Motion" },
-    brand: { en: "Brand film", vi: "Phim thương hiệu" }
+    talking: { en: "Talking head", vi: "Talking head" },
+    interview: { en: "Interviews", vi: "Phỏng vấn" },
+    social: { en: "Events & social", vi: "Sự kiện & social" }
   },
 
   projects: [
-    { title: "Project title", client: "Client", year: "2026", category: "podcast", vertical: false, url: "", thumb: "" },
-    { title: "Project title", client: "Client", year: "2026", category: "shorts", vertical: true, url: "", thumb: "" },
-    { title: "Project title", client: "Client", year: "2026", category: "motion", vertical: false, url: "", thumb: "" },
-    { title: "Project title", client: "Client", year: "2025", category: "brand", vertical: false, url: "", thumb: "" },
-    { title: "Project title", client: "Client", year: "2025", category: "shorts", vertical: true, url: "", thumb: "" },
-    { title: "Project title", client: "Client", year: "2025", category: "podcast", vertical: false, url: "", thumb: "" }
+    // Corporate film
+    { title: "Scholarship Film (EN)", client: "Sacombank", category: "corporate", url: D("1UkNPDZAvOI43gIkUzLy7VIz3igNCkbyj") },
+    { title: "10 Year Journey", client: "IAA", category: "corporate", url: D("19tPHWZurI2xg4ptpnSAklA8TMQdgaQJj") },
+    { title: "Explainer", client: "AXI", category: "corporate", url: D("1UC3G4sUvbGlWnK4jdNYhHOYfDBpHB7l0") },
+
+    // Podcast
+    { title: "Dock & Talk #6: Leadership with Compassion", client: "Campus Saigon", category: "podcast", url: D("12Dvi9EBuRkfjSBK-N0cQieIe5A_Izmck") },
+    { title: "REal Talk: The future of hotel investment in Vietnam", client: "JLL", category: "podcast", url: D("15ljdpj6xWo9hbC5E0mIkbWAPk5AmlLuH") },
+    { title: "REal Talk: Vietnam's Industrial & Logistics market", client: "JLL", category: "podcast", url: D("1ISjxNlNhjjNxaeQxQixm0-1HNCHEXolI") },
+
+    // Talking head
+    { title: "KB01", client: "YN & Associates", category: "talking", url: D("1UBRfXYU38lnVquHW1Tn4akEHz4p-9y-U") },
+    { title: "Why I Recommend Blogging to Every Law Firm", client: "YouTube creator (US)", category: "talking", url: D("1jSkkXGOgsX21_ux1RYSJoIigGnY-7Gng") },
+    { title: "Why Every Business Owner Needs to Think Like an SEO Strategist", client: "YouTube creator (US)", category: "talking", url: D("1a5iwFlPgpVu5MnBA9pZxDLTumPFKVsdd") },
+    { title: "The Ultimate Guide to Apple Notes", client: "YouTube creator (US)", category: "talking", url: D("1XjasqKElaVeLW5AF8RqRTj2-OR0J67Ea") },
+
+    // MICE — Interviews
+    { title: "KOL #1 Interview", client: "Appasamy", category: "interview", url: D("1G74VO9miSdh_xqy1GnFecu9wf4KTY6Aq") },
+    { title: "Turning Data Into Daily Practice", client: "Dr. Obeda Kailani & Dr. Ahmed Elshinnawi", category: "interview", url: D("1pZ_Ib2lPloZ4x7kSNA9B6u7RKjW5J_-l") },
+    { title: "Presbyopia in Focus", client: "Drs. Francesco Carones & Andrea Janeková", category: "interview", url: D("1N6_qQeQ4uSSEObPn4xTv5OHhmaXA7NGA") },
+    { title: "Interventional Glaucoma", client: "Glaukos · Dr. Jasper Wong", category: "interview", url: D("1vVATTmzx26T7G492sPPuhipONq2IZKLy") },
+
+    // Event highlight + Social media shorts
+    { title: "Event Highlight", client: "YN & Associates", category: "social", url: D("1VNJoDj98DxCAz-io6_bqQOvyKnukU35O") },
+    { title: "KOL Interview Sizzle Reel", client: "AOC Da Nang", category: "social", url: D("1f8zByNLBNlciN6htXHlpubx6dujLxl8v") },
+    { title: "Social Media Short #1", client: "AOC Da Nang", category: "social", url: D("1TAjoHxRAU7sGUDMNSIuZorlHIPI_3Ae3") },
+    { title: "Social Media Short #2", client: "AOC Da Nang", category: "social", url: D("1U5UPvOQxdyKeYTlfB3afqVpuV2eA2KQ0") },
+    { title: "Reel", client: "AXI", category: "social", vertical: true, url: D("1W-PeCNr4BRKakKcuouzQB74Cn2Ik0OA8") },
+    { title: "KB01 (9:16)", client: "YN & Associates", category: "social", vertical: true, url: D("1Z9I3uBO_MlqoUFf1vgZkU3yg3RT9MLFF") },
+    { title: "Social Reel 1", client: "SRV", category: "social", url: D("1-2zuv1Bz0Rv3nfoLFYPrChnFhStFAkuQ") },
+    { title: "Social Reel 2", client: "SRV", category: "social", url: D("1s4YcTghDQ1RnhIpJJdKK3oqpsB9AScww") },
+    { title: "Social Reel 3", client: "SRV", category: "social", url: D("1RllJlMnGnafA74GqC3twCGqDPH6shDj8") }
   ],
 
   contact: {
     email: "",
     phone: "",
     links: [
-      { label: "YouTube", url: "" },
-      { label: "Instagram", url: "" },
-      { label: "Behance", url: "" },
-      { label: "LinkedIn", url: "" }
+      { label: "LinkedIn", url: "" },
+      { label: "Portfolio (Google Drive)", url: "https://drive.google.com/drive/folders/1N8b4_6WHNxGlrk2WrpGmyIfGpxMn2gzs" }
     ]
   }
 };
