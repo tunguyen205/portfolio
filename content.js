@@ -144,7 +144,7 @@ window.SITE = {
     { title: "REal Talk: What Are the Key Forces Transforming Vietnam's Industrial & Logistics Market?", client: "JLL", category: "podcast", url: D("1ISjxNlNhjjNxaeQxQixm0-1HNCHEXolI"), thumb: "assets/thumbs/1ISjxNlNhjjNxaeQxQixm0-1HNCHEXolI.jpg" },
 
     // Talking head
-    { title: "Business Law Firm", client: "YN & Associates", category: "talking", url: D("1UBRfXYU38lnVquHW1Tn4akEHz4p-9y-U") },
+    { title: "When Your Co-Founder Becomes Your Competitor", client: "YN & Associates", category: "talking", url: D("1W-hb2uSoBHG2J1nhy49iCiUDyIlF4_9K"), thumb: "assets/thumbs/1W-hb2uSoBHG2J1nhy49iCiUDyIlF4_9K.jpg" },
     { title: "Axi Select Explained in 10 Minutes", client: "Axi", category: "talking", url: D("1UC3G4sUvbGlWnK4jdNYhHOYfDBpHB7l0") },
     { title: "Why I Recommend Blogging to Every Law Firm (Even If It Takes Time)", client: "YouTube creator (US)", category: "talking", url: D("1jSkkXGOgsX21_ux1RYSJoIigGnY-7Gng") },
     { title: "Why Every Business Owner Needs to Think Like an SEO Strategist", client: "YouTube creator (US)", category: "talking", url: D("1a5iwFlPgpVu5MnBA9pZxDLTumPFKVsdd") },
