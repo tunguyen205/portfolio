@@ -149,6 +149,8 @@ window.SITE = {
     { title: "Why I Recommend Blogging to Every Law Firm (Even If It Takes Time)", client: "YouTube creator (US)", category: "talking", url: D("1jSkkXGOgsX21_ux1RYSJoIigGnY-7Gng") },
     { title: "Why Every Business Owner Needs to Think Like an SEO Strategist", client: "YouTube creator (US)", category: "talking", url: D("1a5iwFlPgpVu5MnBA9pZxDLTumPFKVsdd") },
     { title: "The Ultimate Guide to Apple Notes: 32 Features to Streamline Your Day", client: "YouTube creator (US)", category: "talking", url: D("1XjasqKElaVeLW5AF8RqRTj2-OR0J67Ea") },
+    { title: "3 Notion Alternatives to Simplify Your Digital Life", client: "YouTube creator (US)", category: "talking", url: D("1BEl4G7XsLKBlbumaZxd5zGMHxiVeXDKP"), thumb: "assets/thumbs/1BEl4G7XsLKBlbumaZxd5zGMHxiVeXDKP.jpg" },
+    { title: "These Two Writing Exercises Changed How I Write (From Ursula K. Le Guin)", client: "ProWritingAid", category: "talking", url: D("1jzMA-6OoQQrvRKA1750mkNJarLys4oQX"), thumb: "assets/thumbs/1jzMA-6OoQQrvRKA1750mkNJarLys4oQX.jpg" },
 
     // MICE — Interviews
     { title: "KOL #1 Interview", client: "Appasamy", category: "interview", url: D("1G74VO9miSdh_xqy1GnFecu9wf4KTY6Aq") },
