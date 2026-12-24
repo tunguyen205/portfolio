@@ -164,9 +164,9 @@ window.SITE = {
     { title: "Social Media Short #1", client: "AOC Da Nang", category: "social", url: D("1TAjoHxRAU7sGUDMNSIuZorlHIPI_3Ae3") },
     { title: "Axi Select", client: "Axi", category: "reels", vertical: true, url: D("1W-PeCNr4BRKakKcuouzQB74Cn2Ik0OA8"), thumb: "assets/thumbs/1W-PeCNr4BRKakKcuouzQB74Cn2Ik0OA8.jpg" },
     { title: "Reel 2", client: "YN & Associates", category: "reels", vertical: true, url: D("1Z9I3uBO_MlqoUFf1vgZkU3yg3RT9MLFF") },
-    { title: "Social Reel 1", client: "SRV", category: "reels", vertical: true, url: D("1-2zuv1Bz0Rv3nfoLFYPrChnFhStFAkuQ") },
-    { title: "Social Reel 2", client: "SRV", category: "reels", vertical: true, url: D("1s4YcTghDQ1RnhIpJJdKK3oqpsB9AScww") },
-    { title: "Social Reel 3", client: "SRV", category: "reels", vertical: true, url: D("1RllJlMnGnafA74GqC3twCGqDPH6shDj8"), thumb: "assets/thumbs/1RllJlMnGnafA74GqC3twCGqDPH6shDj8.jpg" }
+    { title: "Social Reel 1", client: "Laboratoire SVR Vietnam", category: "reels", vertical: true, url: D("1-2zuv1Bz0Rv3nfoLFYPrChnFhStFAkuQ") },
+    { title: "Social Reel 2", client: "Laboratoire SVR Vietnam", category: "reels", vertical: true, url: D("1s4YcTghDQ1RnhIpJJdKK3oqpsB9AScww") },
+    { title: "Social Reel 3", client: "Laboratoire SVR Vietnam", category: "reels", vertical: true, url: D("1RllJlMnGnafA74GqC3twCGqDPH6shDj8"), thumb: "assets/thumbs/1RllJlMnGnafA74GqC3twCGqDPH6shDj8.jpg" }
   ],
 
   contact: {
