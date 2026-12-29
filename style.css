@@ -200,7 +200,7 @@ img { display: block; max-width: 100%; }
 /* modal */
 .modal { position: fixed; inset: 0; z-index: 200; display: grid; place-items: safe center; padding: 56px 24px 24px; overflow-y: auto; }
 .modal[hidden] { display: none; }
-.modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.92); }
+.modal-backdrop { position: fixed; inset: 0; background: #000; }
 .modal-box { position: relative; width: min(1200px, 100%, calc((100vh - 220px) * 16 / 9)); }
 .modal-box.vertical { width: min(420px, 100%, max(260px, calc((100vh - 240px) * 9 / 16))); }
 .player { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: 6px; overflow: hidden; }
