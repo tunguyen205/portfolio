@@ -164,9 +164,10 @@ window.SITE = {
     { title: "Social Media Short #1", client: "AOC Da Nang", category: "social", url: D("1TAjoHxRAU7sGUDMNSIuZorlHIPI_3Ae3") },
     { title: "Axi Select", client: "Axi", category: "reels", vertical: true, url: D("1W-PeCNr4BRKakKcuouzQB74Cn2Ik0OA8"), thumb: "assets/thumbs/1W-PeCNr4BRKakKcuouzQB74Cn2Ik0OA8.jpg" },
     { title: "Reel 2", client: "YN & Associates", category: "reels", vertical: true, url: D("1Z9I3uBO_MlqoUFf1vgZkU3yg3RT9MLFF") },
-    { title: "Social Reel 1", client: "Laboratoire SVR Vietnam", category: "reels", vertical: true, url: D("1-2zuv1Bz0Rv3nfoLFYPrChnFhStFAkuQ") },
-    { title: "Social Reel 2", client: "Laboratoire SVR Vietnam", category: "reels", vertical: true, url: D("1s4YcTghDQ1RnhIpJJdKK3oqpsB9AScww") },
-    { title: "Social Reel 3", client: "Laboratoire SVR Vietnam", category: "reels", vertical: true, url: D("1RllJlMnGnafA74GqC3twCGqDPH6shDj8"), thumb: "assets/thumbs/1RllJlMnGnafA74GqC3twCGqDPH6shDj8.jpg" }
+    { title: "Social Reel", client: "Laboratoire SVR Vietnam", category: "reels", vertical: true, url: D("1-2zuv1Bz0Rv3nfoLFYPrChnFhStFAkuQ") },
+    { title: "Reel 1", client: "Podcast 101", category: "reels", vertical: true, url: D("1JU7JkaR69qQAkOoLrxmhVk3U6W7XjG3n"), thumb: "assets/thumbs/1JU7JkaR69qQAkOoLrxmhVk3U6W7XjG3n.jpg" },
+    { title: "Reel 2", client: "Podcast 101", category: "reels", vertical: true, url: D("1WtWttvdJgE7Zgfmwa8BGVscUWQ7CtNpt"), thumb: "assets/thumbs/1WtWttvdJgE7Zgfmwa8BGVscUWQ7CtNpt.jpg" },
+    { title: "100 triệu phim tổng kết: phí hay không?", client: "G92 Media", category: "reels", vertical: true, url: D("1CYSG76e8zDusm7P7YogmRw8d35qKZD4M"), thumb: "assets/thumbs/1CYSG76e8zDusm7P7YogmRw8d35qKZD4M.jpg" }
   ],
 
   contact: {
