@@ -22,10 +22,10 @@
       "hero.l1": "Cắt đúng", "hero.l2": "từng beat.",
       "hero.reel": "Xem showreel", "hero.work": "Xem dự án", "hero.pdf": "Portfolio PDF ↗",
       "work.title": "Dự án tiêu biểu", "modal.role": "Vai trò",
-      "about.title": "Giới thiệu", "about.clients": "Đã làm cho", "about.experience": "Kinh nghiệm", "process.title": "Cách mình làm",
-      "services.title": "Mình làm gì", "services.tools": "Công cụ",
+      "about.title": "Giới thiệu", "about.clients": "Đã làm cho", "about.experience": "Kinh nghiệm", "process.title": "Cách tôi làm",
+      "services.title": "Tôi làm gì", "services.tools": "Công cụ",
       "contact.title": "Hợp tác",
-      "contact.lead": "Mình đang nhận dự án làm từ xa và dự án quốc tế. Kể mình nghe bạn đang làm gì nhé.",
+      "contact.lead": "Tôi đang nhận dự án làm từ xa và dự án quốc tế. Kể tôi nghe bạn đang làm gì nhé.",
       "contact.noEmail": "email@cuaban.com",
       "footer.top": "Lên đầu trang ↑",
       "card.soon": "Sắp có video"

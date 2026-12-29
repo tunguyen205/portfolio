@@ -28,7 +28,7 @@ window.SITE = {
 
   tagline: {
     en: "Video editor based in Vietnam. For the past 7 years I've been editing corporate films, podcasts, YouTube videos and social content for clients in Vietnam, Singapore, Australia and the US. For me, editing is more than cutting. I find the story in the footage first, then shape the pace and the music around it so the whole piece flows.",
-    vi: "Video editor ở Việt Nam. 7 năm qua mình dựng phim doanh nghiệp, podcast, video YouTube và nội dung social cho khách hàng ở Việt Nam, Singapore, Úc và Mỹ. Với mình, dựng phim không chỉ là cắt ghép. Mình tìm câu chuyện trong footage trước, rồi chỉnh nhịp và nhạc theo câu chuyện đó để cả video liền mạch."
+    vi: "Video editor ở Việt Nam. 7 năm qua tôi dựng phim doanh nghiệp, podcast, video YouTube và nội dung social cho khách hàng ở Việt Nam, Singapore, Úc và Mỹ. Với tôi, dựng phim không chỉ là cắt ghép. Tôi tìm câu chuyện trong footage trước, rồi chỉnh nhịp và nhạc theo câu chuyện đó để cả video liền mạch."
   },
 
 
@@ -42,8 +42,8 @@ window.SITE = {
       "I've worked with Sacombank and Vietbank, and with a few US-based YouTubers and podcasters. I'm registered as a freelance business, so invoicing is simple and you work with me directly. I work remotely and I'm used to different time zones."
     ],
     vi: [
-      "Mình nhận dự án từ footage thô cho đến file xuất cuối: sắp xếp và sync multicam, tìm câu chuyện, rồi làm âm thanh, màu và đồ họa.",
-      "Mình đã làm cho Sacombank, Vietbank và một số YouTuber, podcaster ở Mỹ. Mình có đăng ký hộ kinh doanh nên xuất hóa đơn đơn giản, và bạn làm việc trực tiếp với mình. Mình làm việc từ xa và quen với chuyện lệch múi giờ."
+      "Tôi nhận dự án từ footage thô cho đến file xuất cuối: sắp xếp và sync multicam, tìm câu chuyện, rồi làm âm thanh, màu và đồ họa.",
+      "Tôi đã làm cho Sacombank, Vietbank và một số YouTuber, podcaster ở Mỹ. Tôi có đăng ký hộ kinh doanh nên xuất hóa đơn đơn giản, và bạn làm việc trực tiếp với tôi. Tôi làm việc từ xa và quen với chuyện lệch múi giờ."
     ]
   },
 
@@ -56,11 +56,11 @@ window.SITE = {
   process: [
     {
       title: { en: "Brief and footage", vi: "Brief và footage" },
-      text: { en: "I read the brief and script, then watch all the footage before I cut anything.", vi: "Mình đọc brief, kịch bản, rồi xem hết footage trước khi bắt đầu dựng." }
+      text: { en: "I read the brief and script, then watch all the footage before I cut anything.", vi: "Tôi đọc brief, kịch bản, rồi xem hết footage trước khi bắt đầu dựng." }
     },
     {
       title: { en: "Rough cut", vi: "Bản dựng thô" },
-      text: { en: "Story and pacing come first. For social videos I work out the opening early, because the first few seconds decide whether people keep watching.", vi: "Ưu tiên câu chuyện và nhịp trước. Với video social, mình chốt phần mở đầu sớm vì vài giây đầu quyết định người ta có xem tiếp hay không." }
+      text: { en: "Story and pacing come first. For social videos I work out the opening early, because the first few seconds decide whether people keep watching.", vi: "Ưu tiên câu chuyện và nhịp trước. Với video social, tôi chốt phần mở đầu sớm vì vài giây đầu quyết định người ta có xem tiếp hay không." }
     },
     {
       title: { en: "Sound and finishing", vi: "Âm thanh và hoàn thiện" },
@@ -68,7 +68,7 @@ window.SITE = {
     },
     {
       title: { en: "Feedback", vi: "Góp ý" },
-      text: { en: "I share review links and turn notes around quickly, whether they come from the director, the producer or the client.", vi: "Mình gửi link duyệt và sửa nhanh theo góp ý, dù từ đạo diễn, producer hay khách hàng." }
+      text: { en: "I share review links and turn notes around quickly, whether they come from the director, the producer or the client.", vi: "Tôi gửi link duyệt và sửa nhanh theo góp ý, dù từ đạo diễn, producer hay khách hàng." }
     },
     {
       title: { en: "Delivery", vi: "Bàn giao" },
@@ -93,7 +93,7 @@ window.SITE = {
       place: { en: "Saigon, Vietnam", vi: "Sài Gòn, Việt Nam" },
       text: {
         en: "Senior editor on corporate films, event coverage and digital content for major clients in Vietnam and abroad, including Sacombank, Vietbank, JLL and Kühne Logistics University (Germany). I was full-time until December 2026 and still work with G92 on a project basis.",
-        vi: "Editor chính cho các dự án phim doanh nghiệp, video sự kiện và nội dung digital của nhiều khách hàng lớn trong và ngoài nước như Sacombank, Vietbank, JLL và Đại học Kühne Logistics (Đức). Mình làm toàn thời gian đến tháng 12/2026 và hiện vẫn cộng tác với G92 theo từng dự án."
+        vi: "Editor chính cho các dự án phim doanh nghiệp, video sự kiện và nội dung digital của nhiều khách hàng lớn trong và ngoài nước như Sacombank, Vietbank, JLL và Đại học Kühne Logistics (Đức). Tôi làm toàn thời gian đến tháng 12/2026 và hiện vẫn cộng tác với G92 theo từng dự án."
       }
     }
   ],
@@ -164,7 +164,7 @@ window.SITE = {
     { title: { en: "Best Friend Turned Competitor", vi: "Bạn thân thành đối thủ" }, client: "YN & Associates", role: { en: "Edited start to finish, including After Effects graphics and audio", vi: "Dựng trọn gói, gồm đồ họa After Effects và xử lý âm thanh" }, category: "reels", vertical: true, url: D("1VNJoDj98DxCAz-io6_bqQOvyKnukU35O"), thumb: "assets/thumbs/1VNJoDj98DxCAz-io6_bqQOvyKnukU35O.jpg" },
     { title: { en: "Expert Interview Sizzle Reel at AOC 2026, Da Nang", vi: "Sizzle reel phỏng vấn chuyên gia tại AOC 2026, Đà Nẵng" }, client: "HOYA Vision Care", role: { en: "Handled all visuals, audio, sound design and color on the editorial team's cut, using motion graphics supplied by the agency", vi: "Phụ trách toàn bộ phần hình, âm thanh, SFX và màu trên bản cắt nội dung của team editorial, dùng motion graphics do agency cung cấp" }, hidden: true, category: "social", url: D("1f8zByNLBNlciN6htXHlpubx6dujLxl8v") },
     { title: { en: "MiYOSMART Case Study Contest at AOC 2026, Da Nang", vi: "Cuộc thi MiYOSMART Case Study tại AOC 2026, Đà Nẵng" }, client: "HOYA Vision Care", role: { en: "Handled all visuals, audio, sound design and color on the editorial team's cut, using motion graphics supplied by the agency", vi: "Phụ trách toàn bộ phần hình, âm thanh, SFX và màu trên bản cắt nội dung của team editorial, dùng motion graphics do agency cung cấp" }, hidden: true, category: "social", url: D("1TAjoHxRAU7sGUDMNSIuZorlHIPI_3Ae3") },
-    { title: "Axi Select", client: "Axi", role: { en: "Vertical version of my 16:9 edit, reframed with AI", vi: "Bản dọc từ bản ngang mình dựng, reframe bằng AI" }, category: "reels", vertical: true, url: D("1W-PeCNr4BRKakKcuouzQB74Cn2Ik0OA8"), thumb: "assets/thumbs/1W-PeCNr4BRKakKcuouzQB74Cn2Ik0OA8.jpg" },
+    { title: "Axi Select", client: "Axi", role: { en: "Vertical version of my 16:9 edit, reframed with AI", vi: "Bản dọc từ bản ngang tôi dựng, reframe bằng AI" }, category: "reels", vertical: true, url: D("1W-PeCNr4BRKakKcuouzQB74Cn2Ik0OA8"), thumb: "assets/thumbs/1W-PeCNr4BRKakKcuouzQB74Cn2Ik0OA8.jpg" },
     { title: { en: "11 Words, 1.8 Billion VND Lost", vi: "11 chữ = 1,8 tỷ?" }, client: "YN & Associates", role: { en: "Edited start to finish, including After Effects graphics and audio", vi: "Dựng trọn gói, gồm đồ họa After Effects và xử lý âm thanh" }, category: "reels", vertical: true, url: D("1Z9I3uBO_MlqoUFf1vgZkU3yg3RT9MLFF"), thumb: "assets/thumbs/1Z9I3uBO_MlqoUFf1vgZkU3yg3RT9MLFF.jpg" },
     { title: "SVR Topialyse Gel Lavant", client: "Laboratoire SVR Vietnam", role: { en: "Edited start to finish", vi: "Dựng trọn gói từ đầu đến cuối" }, category: "reels", vertical: true, url: D("1-2zuv1Bz0Rv3nfoLFYPrChnFhStFAkuQ"), thumb: "assets/thumbs/1-2zuv1Bz0Rv3nfoLFYPrChnFhStFAkuQ.jpg" },
     { title: { en: "How Podcasts Build Brand Trust", vi: "Podcast xây niềm tin cho thương hiệu" }, client: "Podcast 101", role: { en: "Edited start to finish", vi: "Dựng trọn gói từ đầu đến cuối" }, category: "reels", vertical: true, url: D("1JU7JkaR69qQAkOoLrxmhVk3U6W7XjG3n"), thumb: "assets/thumbs/1JU7JkaR69qQAkOoLrxmhVk3U6W7XjG3n.jpg" },
