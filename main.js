@@ -8,7 +8,7 @@
       "nav.work": "Work", "nav.about": "About", "nav.process": "Process", "nav.services": "Services", "nav.contact": "Contact",
       "hero.l1": "Cut on", "hero.l2": "the beat.",
       "hero.reel": "Play showreel", "hero.work": "See the work", "hero.pdf": "Portfolio PDF ↗",
-      "work.title": "Selected work",
+      "work.title": "Selected work", "modal.role": "My role",
       "about.title": "About", "about.clients": "Worked with", "about.experience": "Experience", "process.title": "How I work",
       "services.title": "What I edit", "services.tools": "Tools",
       "contact.title": "Let's work",
@@ -21,7 +21,7 @@
       "nav.work": "Dự án", "nav.about": "Giới thiệu", "nav.process": "Quy trình", "nav.services": "Dịch vụ", "nav.contact": "Liên hệ",
       "hero.l1": "Cắt đúng", "hero.l2": "từng beat.",
       "hero.reel": "Xem showreel", "hero.work": "Xem dự án", "hero.pdf": "Portfolio PDF ↗",
-      "work.title": "Dự án tiêu biểu",
+      "work.title": "Dự án tiêu biểu", "modal.role": "Vai trò",
       "about.title": "Giới thiệu", "about.clients": "Đã làm cho", "about.experience": "Kinh nghiệm", "process.title": "Cách mình làm",
       "services.title": "Mình làm gì", "services.tools": "Công cụ",
       "contact.title": "Hợp tác",
@@ -124,7 +124,7 @@
     const th = thumbFor(p);
     const playable = parseVideo(p.url);
     const media = th
-      ? `<img src="${esc(th)}" alt="${esc(p.title)}" loading="lazy" draggable="false" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'placeholder',textContent:'▶'}))">`
+      ? `<img src="${esc(th)}" alt="${esc(t(p.title))}" loading="lazy" draggable="false" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'placeholder',textContent:'▶'}))">`
       : `<div class="placeholder">${esc(UI[lang]["card.soon"])}</div>`;
     return `
       <button type="button" class="card ${p.vertical ? "vertical" : ""}" ${playable ? `data-url="${esc(p.url)}"` : "disabled"}>
@@ -133,7 +133,7 @@
           ${playable ? `<span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>` : ""}
         </div>
         <div class="card-info">
-          <h3>${esc(p.title)}</h3>
+          <h3>${esc(t(p.title))}</h3>
           <p>${esc(p.client)}${p.year ? " · " + esc(p.year) : ""}</p>
         </div>
       </button>`;
@@ -144,7 +144,7 @@
     $("#rails").innerHTML = Object.keys(S.categories)
       .filter((k) => k !== "all")
       .map((k) => {
-        const items = S.projects.filter((p) => p.category === k);
+        const items = S.projects.filter((p) => p.category === k && !p.hidden);
         if (!items.length) return "";
         return `
         <div class="rail reveal">
@@ -198,6 +198,10 @@
     if (!src) return;
     $(".modal-box").classList.toggle("vertical", !!vertical);
     $("#player").innerHTML = `<iframe src="${src}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Video"></iframe>`;
+    const p = S.projects.find((x) => x.url === url);
+    $("#caption").innerHTML = p
+      ? `<h3>${esc(t(p.title))}</h3><p>${esc(p.client)}</p>${p.role ? `<p class="role"><span>${esc(UI[lang]["modal.role"])}</span>${esc(t(p.role))}</p>` : ""}`
+      : "";
     modal.hidden = false;
     document.body.style.overflow = "hidden";
     $(".modal-close").focus();
