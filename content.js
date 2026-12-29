@@ -79,16 +79,16 @@ window.SITE = {
   // Work experience (newest first). No dates on purpose; add "period" text if you want them.
   experience: [
     {
-      when: { en: "Since 2024", vi: "Từ 2024" },
+      when: { en: "Since 2019", vi: "Từ 2019" },
       role: { en: "Freelance Video Editor", vi: "Freelance Video Editor" },
       place: { en: "Remote", vi: "Làm việc từ xa" },
       text: {
-        en: "End-to-end post-production for clients including Playstack LLC and Media MICE (Singapore), along with brands and creators in Vietnam, Australia and the US. Projects cover editing, sound, color and motion graphics, delivered remotely across time zones.",
-        vi: "Đảm nhận trọn gói hậu kỳ cho các khách hàng như Playstack LLC, Media MICE (Singapore), cùng nhiều thương hiệu và nhà sáng tạo nội dung tại Việt Nam, Úc và Mỹ. Công việc gồm dựng phim, âm thanh, chỉnh màu và motion graphics, làm việc từ xa với nhiều múi giờ."
+        en: "End-to-end post-production for brands and creators in Vietnam, Australia and the US, and for Playstack LLC and Media MICE (Singapore) since 2024. Projects cover editing, sound, color and motion graphics, delivered remotely across time zones.",
+        vi: "Đảm nhận trọn gói hậu kỳ cho nhiều thương hiệu và nhà sáng tạo nội dung tại Việt Nam, Úc và Mỹ, đồng thời hợp tác với Playstack LLC và Media MICE (Singapore) từ 2024. Công việc gồm dựng phim, âm thanh, chỉnh màu và motion graphics, làm việc từ xa với nhiều múi giờ."
       }
     },
     {
-      when: { en: "Before", vi: "Trước đó" },
+      when: { en: "Since 2022", vi: "Từ 2022" },
       role: { en: "Senior Video Editor, G92 Media", vi: "Senior Video Editor, G92 Media" },
       place: { en: "Saigon, Vietnam", vi: "Sài Gòn, Việt Nam" },
       text: {
@@ -122,10 +122,10 @@ window.SITE = {
 
   categories: {
     all: { en: "All", vi: "Tất cả" },
-    corporate: { en: "Corporate film", vi: "Phim doanh nghiệp" },
-    reels: { en: "Reels & shorts", vi: "Reels & shorts" },
-    podcast: { en: "Podcast", vi: "Podcast" },
     talking: { en: "Talking head", vi: "Talking head" },
+    podcast: { en: "Podcast", vi: "Podcast" },
+    reels: { en: "Reels & shorts", vi: "Reels & shorts" },
+    corporate: { en: "Corporate film", vi: "Phim doanh nghiệp" },
     interview: { en: "Interviews", vi: "Phỏng vấn" },
     social: { en: "Events & social", vi: "Sự kiện & social" }
   },
